@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop everyday essentials at ShopEase.">
+  <title>ShopEase | Simple E-commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">ShopEase<span>.</span></a>
+    <nav>
+      <a href="#products">Products</a>
+      <button class="cart-button" id="cart-toggle" aria-label="Open shopping cart">Cart <span id="cart-count">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">SIMPLE • SMART • EVERYDAY</p>
+        <h1>Find your next<br><span>favourite thing.</span></h1>
+        <p>Discover useful everyday products at prices you'll love.</p>
+        <a class="primary-button" href="#products">Explore products</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-circle">🛍️</div><span class="spark spark-one">✦</span><span class="spark spark-two">✧</span></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR COLLECTION</p><h2>Popular products</h2></div>
+        <input id="search" type="search" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <p id="status" class="status">Loading products...</p>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+    <div class="cart-heading"><h2>Your cart</h2><button id="close-cart" class="icon-button" aria-label="Close cart">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-footer">
+      <div class="total-line"><span>Total</span><strong id="cart-total">₹0</strong></div>
+      <form id="checkout-form">
+        <input name="customerName" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Email address" required>
+        <button class="primary-button checkout-button" type="submit">Place demo order</button>
+      </form>
+      <p class="small-note">Demo checkout only. No real payment is taken.</p>
+      <p id="checkout-message" role="status"></p>
+    </div>
+  </aside>
+
+  <footer><p>© 2026 ShopEase. Built as a learning project.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
